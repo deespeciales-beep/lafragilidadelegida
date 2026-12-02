@@ -24,7 +24,7 @@ Verificada: fuente original abierta, cifra y fecha coinciden. Verificada en la f
 
 ## Estado actual
 
-Diciembre de 2026. Se registraron 153 datos de los capítulos 2 a 21, el apéndice de datos perecederos y el anexo de datos. Hay dos correcciones para las dos ediciones y seis diferencias entre fuentes para revisar. Quedan tres datos sin fuente original abierta.
+Diciembre de 2026. Se registraron 153 datos de los capítulos 2 a 21, el apéndice de datos perecederos y el anexo de datos. Hay dos correcciones para las dos ediciones y siete diferencias entre fuentes para revisar. No quedan datos sin fuente abierta.
 
 ## Autor
 
