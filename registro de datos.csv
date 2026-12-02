@@ -1,0 +1,154 @@
+﻿capitulo,pagina es,pagina en,dato,fuente original leida,fecha en la fuente,estado,nota
+6,74,74,"IPC dic 2023 211,4%; nov 2023 160,9%",INDEC IPC,11/1/2024,verificada,
+6,76,76,"Consumo privado 2024 a 2,9%; FBCF caída de 17,2%; construcción caída de 17,5%; industria caída de 8,8%",INDEC Informe de avance del nivel de actividad 4T 2025,20/3/2026,verificada,
+6,76,76,"2025: consumo suba de 7,9%; inversión suba de 16,4%; industria suba de 0,8%; PIB 4,4%",INDEC Informe de avance 4T 2025,20/3/2026,desactualizada,"INDEC revisó el 17/09/2026: PIB 4,5; consumo 8,6; FBCF 16,2; construcción 4,2; industria 0,9. Corte del libro 15/11/2026."
+6,75,75,"Superávit primario 2025 1,4% PIB; financiero 0,2%","Ministerio de Economía, resultado fiscal 2025",16/1/2026,verificada,
+6,75,75,"Pauta cambiaria 2% mensual, baja a 1% desde 1/2/2025","BCRA, comunicado nuevo sendero 1%",14/1/2025,verificada,
+6,76,77,"FMI EFF 20.000 M, desembolso inmediato 12.000 M","FMI, comunicado de aprobación",11/4/2025,verificada,
+6,76,77,Swap Tesoro Estados Unidos hasta 20.000 M,BCRA Informe Monetario Mensual oct 2025,octubre de 2025,verificada,
+6,77,77,Dolarización y cobertura unos 35.000 M (más del 50% del M2),BCRA IPOM dic 2025 (vía cita de prensa),29/1/2026,verificada por cita,Falta abrir el IPOM mismo.
+6,260,272,"Empleo industrial registrado 1.194,6 mil (nov 2023)","Secretaría de Trabajo, SIPA",nov 2023,verificada,
+6,76,76,"Empleo industrial 1.135,0 mil (nov 2025); unos 60.000 menos (5%)","Secretaría de Trabajo, SIPA",nov 2025,sin fuente primaria abierta,No se pudo abrir el informe SIPA con datos de nov 2025.
+6,78,78,"Exportaciones enero a septiembre 2026 77.267 M (suba de 21,6%); saldo 21.198 M; 6.046 M en 2025",INDEC ICA,19/10/2026,verificada,
+6,78,78,"Pobreza 1S 2026 32,3%; 52,9% 1S 2024; 31,6% 1S 2025; 28,2% 2S 2025",INDEC EPH,24/9/2026,verificada,
+6,78,78,"EMAE ago 2026: caída de 1,7%; minas suba de 11,1%; industria caída de 3,2%; comercio caída de 3,5%; construcción caída de 2,5%",INDEC EMAE agosto 2026,21/10/2026,verificada,
+6,78,78,"FBCF 2T 2026 a 11,1% i.a.; PIB 2T suba de 2,0%; consumo suba de 0,4%; exportaciones suba de 13,7%",INDEC Informe de avance 2T 2026,17/9/2026,verificada,
+6,76,76,"IPC oct 2026 33,1% i.a.",INDEC IPC,12/11/2026,verificada,
+6,77,78,Brent 69 USD prom 2025; 124 USD prom oct 2026,EIA STEO noviembre 2026,10/11/2026,verificada,
+6,74,74,Brent debajo de 100 desde el 4/11/2026,Bloomberg Línea y cotizaciones de futuros del 4/11/2026,4/11/2026,verificada por fuente secundaria,El Brent cayó por debajo de 100 dólares el 4/11/2026.
+6,78,78,"Irregularidad familias unos 3,7% abr 2025; 12,1% abr 2026; 12,9% jul 2026; 12,8% ago 2026; empresas 3,8% ago","BCRA Informe sobre Bancos (abr, jul, ago 2026)",2026 a 06 a 19 / 2026 a 09 a 18,verificada,
+6,123,125,Reservas brutas 48.273 M (6/7/2026),BCRA serie diaria (Rava 48.273; Ámbito 48.272),6/7/2026,verificada,
+DP,239,248,"AtlasIntel nov 2026: imagen negativa 62%, positiva 36%; anterior 59% y 38% (2 al 7/10)",AtlasIntel/Bloomberg Latam Pulse,13/11/2026,verificada,Fecha de publicación de la medición de octubre (14/10) sin confirmar.
+DP,239,249,"Encuesta industria: 9,9% importados; 54,0% demanda; 13,9% reducir personal; 4,9% aumentar",INDEC ETN industria,20/10/2026,verificada,
+DP,240,249,LLA más del 40% (26/10/2025),"DINE/CNE escrutinio (40,84%)",26/10/2025,verificada,
+DP,240,249,"Brasil 2a vuelta: Lula 51,79%, F. Bolsonaro 48,21%",TSE totalización,25/10/2026,verificada,
+DP,240,249,"Brent proyección 97 USD 2026, 86 USD 2027",EIA STEO noviembre 2026,10/11/2026,verificada,
+DP,240,248,Conteo AP elecciones Estados Unidos 18/11/2026,AP,18/11/2026,verificada como conteo fechado,El libro lo rotula como conteo en curso.
+5,66,66,Blindaje: ampliación a DEG 10.600 M (unos 13.700 M USD),FMI PR 01/3 y News Brief 00/117,12/1/2001,verificada,
+5,66,67,Paquete total anunciado en 39.000 millones,"FMI IEO, The IMF and Argentina 1991 a 2001, p. 9 (fuente citada por el libro)",18/12/2000,verificada,El IEO da 39.000 M; el anuncio oficial del gobierno fue 39.700 M (Ámbito 19/12/2000).
+5,66,67,"Köhler 21/8/2001: ampliar 8.000 M, 3.000 M para reestructuración",FMI News Brief 01/81,21/8/2001,verificada,
+5,84,84,"Argentina 32,5% de años en default, 7 episodios (1827, 1890, 1951, 1956, 1982, 1989, 2001); Brasil 25,4% y 9; Chile 27,5% y 9; Uruguay 12,8% y 8","Reinhart y Rogoff, NBER WP 13882, tabla 7",marzo de 2008,verificada,
+5,85,85,Más de la mitad de los defaults de ingreso medio con deuda externa menor al 60% del producto,"Reinhart y Rogoff (2009), tabla de umbrales",2009,verificada,
+5,84,84,"Default 2001, más de 95.000 M USD",Reinhart y Rogoff (2009) págs. 75 a 77 vía cita secundaria,2009,verificada por cita,
+5,55,56,"Cagan (1956): hiperinflación, más de 50% mensual","Fischer, Sahay y Végh, NBER WP 8930; Banque de France",2002,verificada,
+5,57,57,Ley 23.928 sancionada 27/3/1991; convertibilidad desde 1/4 a 10.000 australes por dólar,"Ley 23.928, texto en Infoleg",27/3/1991,verificada,
+5,58,58,Ley 24.145 sancionada 24/9/1992; dominio de yacimientos a provincias; privatización de YPF,"Ley 24.145, texto en Infoleg y AFIP",24/9/1992,verificada,
+5,58,59,"Ley 26.197 (2006): provincias hasta 12 millas, Nación más allá","Ley 26.197, texto",6/12/2006,verificada,
+5,59,59,Brady: 23.000 M de capital y 8.000 M de intereses atrasados,"Busso (2016), p. 147, que cita a Ferrer (2012: 407)",,verificada en la fuente citada,"Busso da 23.000 M de capital y 8.000 M de intereses. Ámbito (4/6/2001) informó 22.000 M y 7.880 M; la diferencia viene de Ferrer, no del libro."
+5,62,63,"1990 a 1998: exportaciones suba de 114%, importaciones suba de 670%",INDEC serie ICA (12.353 y 4.077 en 1990; 26.434 y 31.377 en 1998),1990 a 1998,verificada,
+5,62,63,"Deuda externa pública fines 1999 unos 85.000 M; total más de 140.000 M, más del doble que al inicio",Ministerio de Economía vía prensa (84.805 M pública; 144.657 M total); 61.337 M en 1991,mayo de 2000,verificada por cita,
+5,62,63,"Desocupación 18,4% en 1995","INDEC EPH mayo 1995, vía estudio académico",mayo de 1995,verificada,
+5,64,65,"Bancos: 220 a 121 entidades; extranjeros 31 a 39, sucursales 372 a 1.741; top 20 de 68% a 84% de depósitos; cooperativos 45 en 1990 y 3 en 1999","Rapoport (2000), p. 998, cuadro 8,30 y gráfico 8,4",,verificada en la fuente citada,"220 bancos en noviembre de 1990 y 121 en julio de 1999; extranjeros de 31 a 39; sucursales de extranjeros hasta 1.741; veinte mayores de casi 68% a casi 84% de los depósitos; cooperativos de 45 a 3. Idelcoop (2012) da 44 y 2, con otra fecha de corte."
+5,64,64,Ley 21.526 de febrero de 1977,"Ley 21.526, sanción 14/2/1977",14/2/1977,verificada,
+5,66,67,"Megacanje: 52 bonos, unos 30.000 M, cinco bonos nuevos, casi 1.000 pb",FMI IEO p. 50 y recuadro 3.2 págs. 54 a 55,2004,verificada,
+5,66,67,"Ley 25.445: peso atado a canasta dólar y euro, más adelante","Ley 25.445, texto AFIP",21/6/2001,verificada,
+5,66,67,Ley 25.453 de déficit cero promulgada 30/7/2001,"Ley 25.453, AFIP",30/7/2001,verificada,
+5,67,67,3.000 M para reestructuración nunca se usaron,FMI IEO recuadro 3.2,2004,verificada,
+5,67,68,"Fines de nov 2001: más de 3.600 M en tres días; 15.000 M en el año, un quinto",FMI IEO p. 56,2004,verificada,
+5,67,68,Decreto 1570 del 1/12/2001: 250 pesos o dólares por semana,"Decreto 1570/2001, Infoleg",1/12/2001,verificada,
+5,67,68,Ley 25.561 del 6/1/2002 derogó la paridad,"Ley 25.561, Infoleg",6/1/2002,verificada,
+8,89,91,Uruguay: reservas de unos 3.000 M a fines de 2001 a unos 650 M,"FMI, carta de intención de Uruguay, ago 2002",agosto de 2002,verificada,
+8,89,91,"Préstamo puente del Tesoro 1.466 M (lunes 5/8/2002), devuelto el viernes 9 con 271.351 USD de intereses","Tesoro de Estados Unidos, ESF Report to Congress Uruguay (271.350,58)",septiembre de 2002,verificada,
+8,90,92,Uruguay 2002: contracción casi 11%,"FMI carta de intención (proyección caída de 11%); 10,8% primera medición",2002,verificada,La serie revisada posterior del BCU da una caída menor; el libro usa la cifra de época.
+8,90,92,"Ley 17.523 (4/8/2002), Fondo de Estabilidad del Sistema Bancario de 1.500 M","Ley 17.523, IMPO",4/8/2002,verificada,
+8,90,92,Bancos locales perdían más de 100 M por día a fines de julio; 2.200 M reprogramados,"FMI, carta de intención de Uruguay, agosto de 2002",agosto de 2002,verificada parcial,"Salidas de bancos locales de más de 100 M por día, confirmado. Los 2.200 M reprogramados no se abrieron."
+8,91,93,"Canje uruguayo 29/5/2003: 5.400 M, 93% de adhesión, piso 80%, pérdida de valor presente unos 20%","FMI, carta de intención 2003 (93% y 80%)",2003,verificada parcial,Monto y pérdida de valor presente sin fuente abierta.
+8,91,93,Chile: meta inicial de superávit estructural 1% del PIB,"Dipres, La política fiscal de balance estructural",2001,verificada,Meta de superávit estructural de 1% del PIB entre 2001 y 2007.
+8,92,94,FEES 20.211 M a fines de 2008; 11.285 M a fines de 2009; retiro 2009 9.278 M,"Dipres, informes FEES; DF (9.277 M)",diciembre de 2009,verificada,Diferencia de redondeo de 1 M en el retiro.
+8,92,94,"Plan de estímulo 2009 de 4.000 M, 2,8% del PIB, meta estructural a cero","Gobierno de Chile, plan fiscal 6/1/2009; Dipres",5/1/2009,verificada,
+8,94,96,"Decreto 3.088 del 21/6/1999, metas de inflación","Decreto 3.088, Planalto",21/6/1999,verificada,
+8,94,97,Reservas de Brasil fines de 2015: 368.700 M,"Banco Central do Brasil, Relatório de administração 2015",diciembre de 2015,verificada,
+8,95,97,"PIB Brasil caída de 3,8% en 2015 y caída de 3,6% en 2016 (primera medición)","IBGE, Contas Nacionais Trimestrais 4T 2015 y 4T 2016",7/3/2017,verificada,"2015: caída de 3,8% (3/3/2016); 2016: caída de 3,6% (7/3/2017)."
+8,93,95,Participación brasileña en IED en Argentina 4% (2003) a 11% (2008); superávit brasileño 2004 a 2012 más de 30.000 M,"Busso (2016), pp. 212, 214 y 216",,verificada en la fuente citada,"IED brasileña de 4% (2003) a 11% (2008), p. 214; superávit de Brasil de más de 30.000 M entre 2004 y 2012, p. 216; casi 80% de manufacturas, p. 212."
+8,93,95,Néstor Kirchner llegó con el 22% de los votos,"Political Database of the Americas (Georgetown), primera vuelta 27/4/2003",27/4/2003,verificada por fuente secundaria,"22,24%; no se abrió el escrutinio de la DINE."
+10,117,119,Deuda externa en pesos al 31/3/2026: 6.865 M; gobierno general 2.964 M,"INDEC, Balanza de pagos 1T 2026, cuadro III.2",24/6/2026,verificada,
+10,117,119,Fines de 2017: 12% de la deuda externa bruta (unos 28.000 M) en pesos; abril 2018 egresos netos 1.345 M,"INDEC, Balanza de pagos y deuda externa 4T 2017 (22/3/2018)",22/3/2018,verificada parcial,"12% en pesos sobre 232.952 M de deuda externa bruta, unos 28.000 M. La salida de 1.345 M de abril de 2018 no se abrió."
+10,119,121,"Rodrigazo 4/6/1975, devaluación 100%; inflación mar 75 a mar 76 566%; déficit 1975 12,6%; salarios caída de 40%","Novaro (2010), pp. 132, 133 y 158",,verificada en la fuente citada,"Devaluación del 100% (p. 132); inflación de 566,3% entre marzo de 1975 y marzo de 1976 y déficit de 12,6% del PBI (p. 133); la caída del 40% del salario corresponde a Martínez de Hoz (p. 158), como dice el libro."
+10,120,122,Deuda externa de unos 9.700 M (1976) a 45.087 M (1983),"Rapoport (2000), p. 812, cuadro 7,13, con datos del BCRA",,verificada en la fuente citada,9.738 M en 1976 y 45.087 M en 1983 (31.561 público más 13.526 privado).
+10,120,122,Banco Mundial: 10.000 M por compra de armas,"Estimación del Banco Mundial, citada por fuentes académicas",,verificada por cita,
+10,121,123,Inflación 1989 diciembre a diciembre 4.923%,INDEC vía Mercado (4.923%),1989,verificada,
+10,121,123,Alfonsín ganó las elecciones de noviembre de 1985 con 43%,"Novaro (2010), p. 208",,verificada en la fuente citada,"El oficialismo sumó 43,2% en las legislativas de noviembre de 1985."
+10,123,125,Comunicación A 8467 (18/8/2026): hasta 15% de los depósitos en dólares para otras empresas,"BCRA, Com. A 8467",18/8/2026,verificada,
+10,123,125,"Liquidez en dólares 49,9% de los depósitos; compras del BCRA unos 10.000 M hasta junio 2026","BCRA, Informe sobre Bancos de agosto de 2026; Bloomberg Línea con datos del BCRA (3/6/2026)",agosto de 2026,verificada,"Liquidez en moneda extranjera de 49,9% en agosto de 2026; compras de 10.029 M al 3/6/2026."
+10,123,125,Reservas netas negativas por 4.700 M al 13/6/2025; caída de unos 9.000 M en 2025; meta incumplida por unos 10.000 M,"FMI, informe de la primera revisión del EFF (Country Report 25/219)",julio de 2025,verificada parcial,"Negativas por 4.700 M al 13/6/2025, confirmado. La caída de 9.000 M en 2025 y el incumplimiento por 10.000 M no se abrieron en el documento de la segunda revisión."
+10,124,127,M&A 1S 2026: 59% por compradores locales; Visa compra Prisma y Newpay por 1.500 M; Mercuria compra Raízen Argentina,PwC Argentina vía prensa (Mercuria 1.420 M),28/7/2026,verificada,
+11,131,138,"UCI sept 2026 60,1% (61,4% sept 2025); textiles 44,1%; metalmecánica 40,5%",INDEC UCII septiembre 2026,noviembre de 2026,verificada,
+11,131,135,"Crédito en pesos suba de 29,6% real en 2025; 8,8% del PIB a fin de año; crédito en dólares 18.200 M a dic 2025","BCRA, Informe Monetario Mensual de diciembre de 2025",enero de 2026,verificada parcial,"29,6% real y 8,8% del PIB confirmados; el crédito en dólares de 18.200 M no se abrió."
+11,129,133,Producto industrial 1983 10% menor que 1976; empleo industrial caída de 10% 1974 a 1985 (más de 150.000),"Rapoport (2000), pp. 837 y 844 a 845",,verificada en la fuente citada,"Empleo asalariado industrial: caída de 10% entre 1974 y 1985, más de 150.000 obreros (p. 837); producto industrial de 1983 un 10% menor que el de 1976."
+11,129,133,Depreciación de 200% (2002); crecimiento unos 9% anual 2004 a 2007,"Busso (2016), pp. 195 y 196",,verificada en la fuente citada,Depreciación del 200% (p. 195); crecimiento promedio del PBI próximo al 9% anual entre 2004 y 2007 (p. 196).
+12,138,142,"Importación cubría 69,5% del petróleo consumido en 1922 y 58,3% en 1930","Rapoport (2000), p. 147, cuadro 2,7",,verificada en la fuente citada,"Importación de 69,5% del consumo en 1922 y 58,3% en 1930."
+12,139,143,Crédito soviético de unos 100 M (octubre 1958),,,sin fuente primaria abierta,
+12,140,144,Ley 17.319 de hidrocarburos (1967),Ley 17.319,1967,verificada,Citada en el texto de la ley 26.197.
+12,140,144,"Producción 2002 a 2012: petróleo caída de 25%, gas caída de 3,7% (Gadano, vía Busso)","Busso (2016), p. 200, que cita a Gadano (2014: 158)",,verificada en la fuente citada,
+12,140,144,"Ley 26.741 sancionada 3/5/2012, 51% de YPF","Ley 26.741, Boletín Oficial 7/5/2012",3/5/2012,verificada,"Sancionada 3/5/2012, promulgada 4/5/2012; art. 7, 51% de YPF."
+12,140,144,Preska: condena de 16.100 M (15/9/2023); orden de entregar acciones (30/6/2025); Cámara revoca 27/3/2026,Cronología Chequeado y fallos citados; La Nación 27/3/2026,27/3/2026,verificada,
+12,141,145,Balanza energética 2025: superávit 7.815 M; exportaciones del sector más de 10.000 M,"INDEC, ICA diciembre 2025 (20/1/2026), según su difusión en prensa especializada",20/1/2026,verificada por fuente secundaria,Superávit de 7.815 M; exportaciones del sector de 11.086 M. No se abrió el informe del INDEC mismo.
+12,142,146,Ene sep 2026: crudo 7.753 M supera a harina de soja 6.971 M; superávit energético unos 9.400 M (9.427),"BCR, Informativo semanal 13/11/2026, sobre INDEC",13/11/2026,verificada,
+12,142,146,"Combustibles y energía suba de 53,6%, 12.452 M enero a septiembre 2026",INDEC ICA vía CEI Cancillería,20/10/2026,verificada por anexo,No reabierta; consistente con BCR.
+12,143,147,VMOS con más de 60% de avance en marzo 2026; empleo 30.000 a 43.000; 180.000 a 240.000 con arrastre; multiplicador 6,Informe de avance de obra difundido por LMNeuquén (30/3/2026),30/3/2026,dudosa,"La fuente da 58% de avance general al cierre de marzo de 2026, no más de 60%. Las cifras de empleo no se abrieron."
+12,146,150,"RIGI: título VII de la ley 27.742, publicada 8/7/2024; proyectos de más de 200 M; estabilidad 30 años","Cancillería, Síntesis RIGI ley 27.742 (11/7/2024); decreto 749/2024",8/7/2024,verificada,"Publicación 8/7/2024, estabilidad 30 años y mínimo de 200 M confirmados. Plazo de adhesión: dos años desde el 8/7/2024, prorrogable un año."
+13,149,153,"IPC oct 2026: 33,1% i.a.; bienes 28,7%; servicios 42,2%",INDEC IPC octubre 2026,12/11/2026,verificada parcial,Los i.a. por bienes y servicios no se reabrieron; el acumulado sí.
+13,150,154,"IPC 1S 2026: 16,8%; bienes 14,8%; servicios 20,9%",INDEC IPC junio 2026,14/7/2026,verificada,
+13,150,154,"IPC acumulado a oct 2026: 26,3%; bienes 22,6%; servicios 33,8%",INDEC IPC octubre 2026,12/11/2026,verificada,
+13,150,154,"Vehículos GBA 1,3% en 1S y caída de 1,9% en junio; 3,8% a 11,7% según región a octubre",INDEC IPC,,sin fuente primaria abierta,
+13,152,156,"Crédito en pesos jul 2026 a 0,9% real; consumo caída de 2,3%; ago suba de 0,5%","BCRA, Informe sobre Bancos de julio de 2026 (18/9/2026)",18/9/2026,verificada parcial,"Caída real de 0,9% en julio, confirmada; la caída de consumo de 2,3% y la suba de agosto no se abrieron."
+14,156,160,Exportaciones 2025 unos 87.000 M (87.111 M),"Cancillería, CEI, Análisis del comercio de bienes de la Argentina en 2025, con datos del INDEC",abril de 2026,verificada,87.111 M en la serie revisada; el primer informe del INDEC (20/1/2026) había dado 87.077 M.
+14,156,160,Bandas al 13/11/2026: piso 706 y techo 1.968 pesos por dólar,"BCRA vía Perfil (706,07 y 1.968,01)",13/11/2026,verificada,
+14,156,160,Reservas netas fines 2017 casi 28.000 M (FMI); máximo de brutas 63.906 M en enero 2018,Serie diaria de reservas brutas del BCRA (11/1/2018),11/1/2018,verificada parcial,"Máximo de 63.906 M el 11/1/2018, confirmado. Las netas de casi 28.000 M según el FMI no se abrieron."
+16,169,175,Swap con el Tesoro de Estados Unidos por 20.000 M del Fondo de Estabilización Cambiaria,BCRA Informe Monetario Mensual oct 2025,octubre de 2025,verificada,
+16,172,178,Venezuela compró bonos argentinos por al menos 5.600 M (2005 a 2008),"Busso (2016), p. 220, con datos del Ministerio de Economía",,verificada en la fuente citada,
+16,174,180,"Operaciones del 4T 2025 por unos 2.500 M canceladas en diciembre; intereses 17,7 M","BCRA, Estados Contables 2025 (14/5/2026) y comunicado del 9/1/2026",14/5/2026,verificada,"Operaciones por 2.500 M e intereses por 17,743 M."
+17,181,189,"Swap con China 130.000 M de yuanes, plazo de 3 a 5 años (renovación 5/8/2026); tramo activado 35.000 M de yuanes",BCRA comunicado 5/8/2026,5/8/2026,verificada,
+17,182,190,130.000 M de yuanes unos 19.000 M de dólares al 30/6/2026,BCRA vía prensa (unos 19.000 M),5/8/2026,verificada,
+17,182,190,Exportaciones a China de 1.092 M (2002) a 6.232 M (2011),"Busso (2016), p. 209, con datos de COMTRADE",,verificada en la fuente citada,
+17,183,191,Tramo usado de 21.000 M de yuanes (2024) a 7.000 M (2025),"BCRA, Estados Contables 2025 (14/5/2026)",14/5/2026,verificada,"21.000 M de yuanes al cierre de 2024 y 7.000 M al cierre de 2025, unos 1.032 M de dólares."
+17,183,191,"Exportaciones a China 2025: 9.799 M, récord; 11,3%; segundo destino",INDEC ICA anual 2025 vía CEI Cancillería y BCR,20/1/2026,verificada,
+17,183,191,"Ene sep 2026: China cuarto destino con 9,2%",CEI Cancillería sobre INDEC ICA,20/10/2026,verificada,
+18,187,195,Retenciones a la soja 35% antes de la resolución 125,Resolución 125/2008 (10/3/2008) y fallos federales que restituyen el 35% vigente al 10/3/2008,10/3/2008,verificada,Tras el decreto 1176/2008 la soja volvió a la alícuota fija del 35%.
+19,197,205,Argentina unos 35% del crédito pendiente del FMI y unos 46% de la cartera GRA (30/6/2026),"El Economista, 25/8/2026, con datos del FMI",25/8/2026,verificada por fuente secundaria,"34,2% del crédito pendiente y 45,5% de la cuenta de recursos generales en agosto de 2026; no se abrió la tabla del FMI al 30/6/2026."
+19,197,205,"Ingreso al FMI en 1956 por decreto ley 15.970, cuota 150 M; crédito de 75 M en 1957","Rapoport (2000), p. 542 o 543",,verificada parcial,"Decreto 15.970 de 1956 y cuota de 150 millones, confirmados. El crédito de 75 millones de 1957 no se ubicó en el escaneo."
+19,199,207,"Canje 2005: aceptación 76,15%",Ministerio de Economía (resolución 171/2005) vía fuentes académicas,2005,verificada,
+19,199,207,"Cancelación al FMI: DEG 6.876 M, unos 9.900 M de dólares","FMI, comunicado 05/278",15/12/2005,verificada,
+19,199,207,Ley 26.017 (2005); suspendida en 2010 y derogada en 2016 por la ley 27.249,"Ley 27.249, Boletín Oficial 1/4/2016 (art. 1)",31/3/2016,verificada,"La 27.249 deroga las leyes 26.017, 26.547, 26.886 y 26.984; la suspensión de 2010 fue por la ley 26.547."
+19,200,208,Decreto 563 del 26/4/2010; unos 92% reestructurado entre ambos canjes,"HCDN, dictamen de validez del decreto 563 del 26/4/2010 (BO 29/4/2010)",26/4/2010,verificada,"92% de adhesión acumulada en ambos canjes, cifra oficial difundida en 2010."
+19,200,208,Griesa 21/11/2012: pagar unos 1.400 M a NML y otros,"Opinión y orden de Griesa, SDNY, 21/11/2012; Jones Day, dic 2012",21/11/2012,error,"La orden fue por unos 1.330 M, no 1.400 M. Corregir a ""unos 1.330 millones""."
+19,202,211,Club de París: 9.690 M al 30/4/2014; 1.972 M al 30/9/2022,"Club de París, ficha Argentina",2014 / 2022,verificada,
+19,201,209,Ley 27.249 sancionada 31/3/2016; colocación de unos 16.500 M y pago de unos 9.300 M a holdouts,"Ley 27.249 (BO 1/4/2016); Bolsa de Comercio de Rosario, informe del día del pago",31/3/2016,verificada,"16.500 M colocados y unos 9.300 M pagados; los montos de la colocación surgen de fuente institucional secundaria (BCR), no del comunicado de Hacienda."
+19,201,210,SBA 20/6/2018 por 50.000 M; ampliado a unos 56.300 M el 26/10/2018,"FMI, comunicados 18/245 y 18/395",2018,verificada,
+19,201,210,La Argentina recibió alrededor de 44.000 M,"FMI, comunicado 19/268; BCRA, informe de 2020",12/7/2019,verificada,"El capítulo dice alrededor de 44.000 M. El anexo dice 44.500 M, cifra que usa el BCRA en su informe de 2020; el FMI informa DEG 31.910 M, unos 44.100 M. Las dos fuentes son oficiales: el anexo debería nombrar la que usa."
+19,202,210,"Canje 2020 ley extranjera unos 66.000 M: adhesión 93,55%; reestructurado 99,01%",Ministerio de Economía vía Marval y prensa,31/8/2020,verificada,
+19,202,210,"EFF 25/3/2022: DEG 31.914 M, unos 44.000 M, 30 meses","FMI, comunicado 22/89",25/3/2022,verificada,
+19,203,211,Segunda revisión mayo 2026: unos 1.000 M; desembolsado unos 15.800 M,"FMI, Country Report 2026",mayo de 2026,verificada,
+19,202,210,Formación de activos externos 2015 a 2019 más de 86.000 M,"BCRA, Mercado de cambios, deuda y formación de activos externos 2015 a 2019",14/5/2020,verificada,Ese mismo informe del BCRA dice que el FMI desembolsó 44.500 M.
+20,213,221,"Costo de la Cláusula 0,17% del producto por año","Elaboración propia, capítulo 20",,estimación propia,No se verifica: es un cálculo del libro.
+21,223,231,"Ley 27.506 (2019), régimen de economía del conocimiento","Ley 27.506, Boletín Oficial 10/6/2019",22/5/2019,verificada,Sancionada 22/5/2019.
+2,14,14,Argentina recibió en 1889 entre 40 y 50% de las inversiones británicas fuera de Gran Bretaña,"Rapoport (2000), p. 32",,verificada en la fuente citada,
+2,17,17,Deuda privada estimada en 400 millones de pesos oro; total 879 millones de pesos oro (1891),"Rapoport (2000), p. 86",,verificada en la fuente citada,"Nación 205, provincias 153, municipios 26, garantías 95 y deuda privada 400 millones de pesos oro: total 879."
+2,17,17,Servicio de unos 60 millones de pesos oro por año con exportaciones de algo más de 100,"Rapoport (2000), p. 86",,verificada en la fuente citada,Interés de 6% y amortización de 1%: cerca de 60 millones de pesos oro. La cifra de exportaciones no se ubicó en ese pasaje.
+2,18,18,Premio del oro de 209% en abril de 1890,"Williams (1920), p. 115",,verificada en la fuente citada,
+2,18,18,Premio máximo del oro de 364%,"Rapoport (2000), p. 87; Williams (1920), p. 3",,verificada en la fuente citada,"Rapoport da 364%. Williams, fuente de época, da 354% en la tercera semana de octubre de 1891. Conviene mencionar la diferencia o citar a Williams."
+2,20,20,Servicio de la deuda de 17% de las exportaciones en 1884 y 38% en 1889,"Cortés Conde, La deuda pública externa argentina, 1880 a 1906, p. 164",,verificada en la fuente citada,
+2,20,20,"Préstamos provinciales para fundar bancos, cerca de 70 millones de pesos oro","Cortés Conde, La deuda pública externa argentina, 1880 a 1906, pp. 157 y 158",,verificada en la fuente citada,Más de 70 millones de pesos oro (p. 157); alrededor de 70 (p. 158).
+3,26,26,Gran Bretaña: mínimo de 22% de las exportaciones en 1922 y máximo de casi 39% en 1931; Estados Unidos en torno al 9% en los años veinte,"Rapoport (2000), p. 158",,verificada en la fuente citada,"22,2% en 1922 y 38,8% en 1931; Estados Unidos cerca del 9%."
+3,26,26,"Saldo con Estados Unidos de 1.316 millones de pesos oro negativo y con Gran Bretaña de 2.991 millones positivo, 1914 a 1934","Rapoport (2000), p. 159",,verificada en la fuente citada,
+3,26,26,"1929: 99% de la carne enfriada y 76% de la carne exportada a Gran Bretaña; 40% del consumo británico de carne, 85% del lino, 75% del maíz","Rapoport (2000), p. 160",,verificada en la fuente citada,
+3,28,28,"Convenio D'Abernon de 1929, crédito recíproco de 100 millones de pesos oro","Rapoport (2000), p. 233",,verificada en la fuente citada,
+3,28,28,"Reapertura de la Caja de Conversión el 25/8/1927 a 2,2727 pesos por peso oro","Rapoport (2000), p. 152",,verificada en la fuente citada,
+3,29,29,Entre 1929 y 1930 las exportaciones cayeron 36% y las importaciones 14%,"Rapoport (2000), pp. 230 y 231",,verificada en la fuente citada,
+3,32,31,Roca Runciman: cuota de carne enfriada 10% menor que la de junio de 1932; 15% para frigoríficos nacionales; remesas británicas de unos 15 millones de libras por año,"Rapoport (2000), pp. 235 y 236",,verificada en la fuente citada,Cuota 10% menor que la importada hasta junio de 1932 y 15% para frigoríficos nacionales (p. 235); remesas de cerca de 15 millones de libras (p. 236).
+3,33,33,"Embarques de 1927: frigoríficos norteamericanos 58,5%, británicos 29,6%, argentinos 11,9%","Rapoport (2000), p. 181",,verificada en la fuente citada,"58,5%, 29,64% y 11,86%."
+3,34,34,Banco Central creado por la ley 12.155 de marzo de 1935,"BCRA, Historia institucional; Ley 12.155",28/3/1935,verificada,Sancionada y promulgada el 28/3/1935.
+3,37,38,Promesa de préstamo de 110 millones de dólares del fondo de estabilización norteamericano (1941),"Rapoport (2000), p. 259",,verificada en la fuente citada,"Préstamo de 110 millones del fondo de estabilización y del Eximbank, febrero de 1941."
+3,38,38,"Industria manufacturera de 17,7% del producto (1925 a 1929) a 21% (1940 a 1944)","Rapoport (2000), p. 256",,verificada en la fuente citada,
+4,47,47,Compra de los ferrocarriles británicos el 13/2/1947 por 2.029 millones de pesos,"Rapoport (2000), p. 420",,verificada en la fuente citada,"2.029 millones de pesos, unos 750 millones de dólares."
+4,49,50,"Plan Marshall: unos 13.000 millones de dólares a Europa occidental entre 1948 y 1951; Francia unos 2.600 millones, 85% donaciones, casi 70% de su déficit externo","Rapoport (2000), p. 424",,verificada parcial,"Francia 2.600 millones, 85% en donaciones, 69,5% de su déficit corriente, confirmado. El total de 13.000 millones no se ubicó en Rapoport."
+4,51,51,Déficit comercial de casi 140 millones de dólares en 1949; 310 y 491 millones en 1951 y 1952,"Rapoport (2000), p. 422 (cuadro 4,19)",,verificada en la fuente citada,"Saldos de 138,8 (1949), 310,8 (1951) y 491,5 (1952) millones de dólares."
+4,51,52,"Eximbank, mayo de 1950: préstamo de 125 millones de dólares","Rapoport (2000), p. 468",,verificada en la fuente citada,Préstamo de 125 millones de dólares en 1950; el mes no se cotejó por la calidad del escaneo.
+4,52,53,"Ley 14.222 de agosto de 1953: giro de utilidades hasta 8% anual del capital desde el segundo año, repatriación a los diez años","Rapoport (2000), p. 476 o 477",,verificada en la fuente citada,
+7,84,84,"Brasil 25,4% de sus años en default (nueve episodios); Chile 27,5% (nueve); Uruguay 12,8% (ocho)","Reinhart y Rogoff (2009), según reseña de sus cuadros",2009,verificada parcial,"Brasil 25,4% con nueve episodios y Chile con nueve, confirmados en fuente secundaria; Uruguay no se cotejó y el cuadro del libro no se abrió."
+7,87,88,De las 375 cajas que quedaban salieron 77 bancos cooperativos y siguieron 102 cajas,"Plotinsky, Revista Idelcoop (2012 y 2017)",,verificada en la fuente citada,273 de las 375 cajas se transformaron en 77 bancos cooperativos; 102 siguieron como cajas.
+9,106,108,Perón presidente en octubre de 1973 con el 62% de los votos,"Novaro (2010), p. 126",,verificada en la fuente citada,
+9,106,109,"Inflación de 58,5% en 1972 antes del pacto social","Novaro (2010), p. 122",,verificada en la fuente citada,
+9,107,109,"Alfonsín, 30/10/1983: 52% contra 40% de Lúder","Novaro (2010), capítulo 6",,verificada en la fuente citada,52% contra 40% de Luder.
+9,107,110,"Fondos argentinos en el exterior de unos 43.000 millones de dólares, casi igual a la deuda externa","Novaro (2010), p. 205",,verificada en la fuente citada,"Unos 43.000 millones, casi equivalente al total de la deuda externa."
+9,110,113,"Deuda pública de 29,2% a 41,4% del producto entre 1993 y 1998 (Mussa)","FMI, discurso de Anne Krueger (17/7/2002); Mussa (2002) no se abrió",17/7/2002,verificada parcial,El FMI da menos de 33% a comienzos de los noventa y más de 41% en 1998; las cifras exactas de Mussa no se cotejaron.
